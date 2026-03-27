@@ -1,1 +1,3 @@
-# AI_Friday
+# Welcome to your Lovable project
+
+TODO: Document your project here
